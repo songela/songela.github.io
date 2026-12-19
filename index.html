@@ -1,32 +1,75 @@
 <!DOCTYPE html>
 <html>
 
-<head>
-    <title>Songela Chen</title>
+    <head>
+        <title>Songela Chen</title>
 
-    <meta charset="UTF-8">
-    <meta name="description" content="Songela Chen's personal website">
-    <meta name="author" content="Songela Chen">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="UTF-8">
+        <meta name="description" content="Songela Chen's personal website">
+        <meta name="author" content="Songela Chen">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="preconnect" href="https://rsms.me/">
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
-    <link rel="stylesheet" href="skeleton.css" />
-</head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="skeleton.css" />
+    </head>
 
-<body>
-    <div id="wrapper">
+    <body>
         <div class="container">
 
-            <h3>Songela W. Chen</h3>
-            <p>I am a PhD candidate in the <a href="http://www.cchem.berkeley.edu/dtlgrp/">Limmer Group</a> in the Department of Chemistry at the University of California, Berkeley. My research focuses on <strong>optimization of non-equilibrium systems</strong> with energy applications. Most of my PhD work so far has examined tradeoffs between accuracy, speed, and <strong>heat dissipation in logic circuits</strong>, particularly in the limit that thermal noise becomes important as devices get smaller. More recently, I am probing dynamics of energy transfer in the photosystem II supercomplex. To do this, I use techniques from <strong>stochastic thermodynamics</strong>, optimal control theory, and machine learning.</p>
+            <h1>Songela W. Chen</h1>
+            <p>I am a physical chemistry PhD candidate in the <a href="http://www.cchem.berkeley.edu/dtlgrp/">Limmer Group</a> at the University of California, Berkeley. My research focuses on <strong>optimization of non-equilibrium systems</strong> with energy applications. Most of my PhD work so far has examined tradeoffs between accuracy, speed, and <strong>heat dissipation in logic circuits</strong>, particularly in the limit that thermal noise becomes important as devices get smaller. More recently, I am probing dynamics of energy transfer in the photosystem II supercomplex. To do this, I use techniques from <strong>stochastic thermodynamics</strong>, optimal control theory, and machine learning.</p>
 
-            <p>Prior to Berkeley, I worked as a Scientific Associate at <a href="https://www.deshawresearch.com">D. E. Shaw Research</a> developing better methods to predict small molecule binding free energies in computational drug discovery.</p>
-            
-            <p>Here are my <a href="cv.pdf">CV</a> and <a href="https://scholar.google.com/citations?user=wNxyzpoAAAAJ&hl=en">publications</a>.</p>
-            
-            <p style="font-size:0.7em;">&copy; Songela Chen 2022&ndash;<script>document.write(/\d{4}/.exec(Date())[0])</script>, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></p>
+            <p>Prior to Berkeley, I worked as a Scientific Associate at <a href="https://www.deshawresearch.com">D. E. Shaw Research</a> developing better methods to predict small molecule binding free energies in computational drug discovery. I obtained my undergraduate degree in chemistry with a minor in Chinese from <a href="https://web.mit.edu/" target="_blank">MIT</a>.</p>
 
-    </div>
-</body>
+            <p align="center">[<a href="cv.pdf">CV</a>]
+            [<a href="https://scholar.google.com/citations?user=wNxyzpoAAAAJ&sortby=pubdate" target="_blank">Google Scholar</a>]
+            [<a href="https://www.linkedin.com/in/songela-chen" target="_blank">LinkedIn</a>]
+            [<a href="https://orcid.org/0000-0001-8046-4056" target="_blank">ORCID</a>]
+            </p>
+        </div>
+
+        <div class="container list-item">
+            <div><h3>Publications</h3></div>
+            <p>Please see <a href="https://scholar.google.com/citations?user=wNxyzpoAAAAJ&sortby=pubdate" target="_blank">Google Scholar</a> for full list, including those prior to graduate school.
+            <div class="publication">
+                <img class="thumbnail" src="assets/markov-learning.jpg" alt="">
+                <div class="paper-content">
+                    <h6>Entropy Production Bounds the Accuracy of Computation in Markov Networks</h6>
+                    <p><strong>Songela W. Chen</strong> and David T. Limmer</p>
+                    <p><i><a href="https://arxiv.org/abs/2608.23764" target="_blank">arXiv</a></i>, 2026. 
+                    [<a href="https://doi.org/10.5281/zenodo.22074024" target="_blank">Code</a>] </p>
+                </div>
+            </div>
+
+            <div class="publication">
+                <img class="thumbnail" src="assets/bit-erasure.png" alt="">
+                <div class="paper-content">
+                    <h6>Optimal Control of Bit Erasure in Stochastic Random Access Memory</h6>
+                    <p><strong>Songela W. Chen</strong> and David T. Limmer</p>
+                    <p><i><a href="https://doi.org/10.1103/bmsv-mlq5" target="_blank">PRX Energy</a></i>, 2026. 
+                    [<a href="https://arxiv.org/abs/2601.14387" target="_blank">arXiv</a>] 
+                    [<a href="https://zenodo.org/records/19582802" target="_blank">Code</a>]</p>
+                </div>
+            </div>
+
+            <div class="publication">
+                <img class="thumbnail" src="assets/stochastic-bounds.png" alt="">
+                <div class="paper-content">
+                    <h6>Stochastic thermodynamic bounds on logical circuit operation</h6>
+                    <p>Phillip Helms*, <strong>Songela W. Chen</strong>*, and David T. Limmer</p>
+                    <p><i><a href="https://doi.org/10.1103/PhysRevE.111.034110" target="_blank">Phys. Rev. E</a></i>, 2025. 
+                    [<a href="https://arxiv.org/abs/2211.00670" target="_blank">arXiv</a>] 
+                    [<a href="https://doi.org/10.5281/zenodo.12710728" target="_blank">Code</a>]</p>
+                </div>
+            </div>
+
+            <p>* equal contribution</p>
+        </div>
+
+        <div class="container">
+            <p align="center" style="font-size:0.7em;">&copy; Songela Chen 2022&ndash;<script>document.write(/\d{4}/.exec(Date())[0])</script>, licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> <img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"></p>
+        </div>
+    </body>
 </html>
